@@ -1,0 +1,11 @@
+Enhedsnavn, Port, IpAdresse, SubnetMaske, VLAN_ID
+Router_HQ, Gi0/0, 10.0.0.1, 255.255.255.252, 
+Router_HQ, Gi0/1.10, 192.168.10.1, 255.255.255.0, 10
+Router_HQ, Gi0/1.20, 192.168.20.1, 255.255.255.0, 20
+Switch_Floor1, Fa0/1, , , 10
+Switch_Floor1, Fa0/2, , , 10
+Switch_Floor1, Fa0/3, , , 20
+Switch_Floor1, vlan 10, 192.168.10.2, 255.255.255.0, 10
+Switch_Floor2, Fa0/1, , , 20
+Switch_Floor2, Fa0/2, , , 20
+Switch_Floor2, vlan 20, 192.168.20.2, 255.255.255.0, 20
